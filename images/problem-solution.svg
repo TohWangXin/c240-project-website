@@ -1,0 +1,51 @@
+<!-- Problem Solution Illustration -->
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="problemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="400" fill="#f9fafb"/>
+  
+  <!-- Problem side (left) -->
+  <rect x="0" y="0" width="280" height="400" fill="#fef2f2"/>
+  <text x="140" y="50" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#dc2626">Problems</text>
+  
+  <!-- Tangled lines representing complexity -->
+  <path d="M50 100 Q150 120 250 100 Q200 150 100 180 Q180 200 220 150" stroke="#dc2626" stroke-width="3" fill="none"/>
+  <path d="M70 200 Q170 180 230 220 Q150 250 80 230 Q200 280 180 200" stroke="#dc2626" stroke-width="2" fill="none"/>
+  
+  <!-- Problem icons -->
+  <circle cx="80" cy="140" r="15" fill="#fca5a5"/>
+  <rect x="180" y="125" width="30" height="30" fill="#fca5a5"/>
+  <polygon points="150,280 170,250 190,280" fill="#fca5a5"/>
+  
+  <!-- Arrow -->
+  <path d="M280 200 L320 200" stroke="url(#problemGrad)" stroke-width="4" marker-end="url(#arrowhead)"/>
+  
+  <!-- Solution side (right) -->
+  <rect x="320" y="0" width="280" height="400" fill="#f0fdf4"/>
+  <text x="460" y="50" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#16a34a">Solutions</text>
+  
+  <!-- Clean organized lines -->
+  <line x1="350" y1="120" x2="550" y2="120" stroke="#16a34a" stroke-width="2"/>
+  <line x1="350" y1="160" x2="550" y2="160" stroke="#16a34a" stroke-width="2"/>
+  <line x1="350" y1="200" x2="550" y2="200" stroke="#16a34a" stroke-width="2"/>
+  <line x1="350" y1="240" x2="550" y2="240" stroke="#16a34a" stroke-width="2"/>
+  
+  <!-- Solution icons -->
+  <circle cx="380" cy="140" r="10" fill="#22c55e"/>
+  <circle cx="420" cy="180" r="10" fill="#22c55e"/>
+  <circle cx="480" cy="220" r="10" fill="#22c55e"/>
+  <circle cx="520" cy="160" r="10" fill="#22c55e"/>
+  
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="url(#problemGrad)"/>
+    </marker>
+  </defs>
+</svg>
